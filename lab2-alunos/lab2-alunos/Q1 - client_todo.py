@@ -1,5 +1,5 @@
 import socket
-
+# teste1
 host = 'localhost' # assumes server is running locally
 port = 50002# port number should be the same as the server
 
